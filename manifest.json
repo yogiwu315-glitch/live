@@ -1,0 +1,10 @@
+{
+  "id": "sidebar-diary",
+  "name": "live",
+  "version": "0.1.5",
+  "minAppVersion": "1.7.2",
+  "description": "在右侧按日期写日记，跟随中间笔记并关联同日文档。",
+  "author": "live contributors",
+  "isDesktopOnly": true
+}
+
