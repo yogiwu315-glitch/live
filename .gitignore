@@ -1,0 +1,11 @@
+/.check/
+/.obsidian/
+/dist/
+/data.json
+/node_modules/
+*.zip
+*.log
+.env*
+.DS_Store
+Thumbs.db
+
