@@ -1,0 +1,95 @@
+.sd-panel {
+  padding: 10px 12px !important;
+  overflow: auto;
+}
+.sd-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin: 5px 0;
+}
+.sd-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  align-items: center;
+  gap: 2px;
+  margin: 10px 0;
+  font-size: var(--font-ui-small);
+}
+.sd-grid button {
+  box-shadow: none;
+  background: transparent;
+  padding: 0;
+  height: 28px;
+  position: relative;
+}
+.sd-grid button:hover {
+  background: var(--background-modifier-hover);
+}
+.sd-grid .today {
+  color: var(--text-accent);
+  font-weight: bold;
+}
+.sd-grid button.selected {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+.sd-grid .written:after {
+  content: "";
+  position: absolute;
+  bottom: 1px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.sd-panel label {
+  display: flex;
+  align-items: center;
+  font-size: var(--font-ui-small);
+  gap: 5px;
+}
+.sd-options {
+  display: flex;
+  align-items: center;
+  gap: 6px 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.sd-options .sd-jump {
+  padding: 2px 7px;
+  height: 24px;
+  font-size: var(--font-ui-small);
+}
+.sd-options label {
+  cursor: pointer;
+  white-space: nowrap;
+  gap: 4px;
+}
+.sd-options input[type="checkbox"] {
+  margin: 0;
+  flex: none;
+}
+.sd-empty {
+  padding: 18px !important;
+}
+.workspace-split.mod-right-split
+  .sd-writing
+  :is(.inline-title, .metadata-container) {
+  display: none !important;
+}
+.sd-empty button {
+  width: 100%;
+  height: 100%;
+  align-items: flex-start;
+  justify-content: flex-start;
+  white-space: normal;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-muted);
+  cursor: text;
+}
+
